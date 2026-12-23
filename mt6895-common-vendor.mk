@@ -185,6 +185,7 @@ PRODUCT_PACKAGES += \
     libGLES_meow \
     libMEOW_data \
     libMEOW_gift \
+    libMEOW_mfrc_ext \
     libMEOW_qt \
     libMEOW_trace \
     libGLES_mali \
@@ -383,14 +384,20 @@ PRODUCT_PACKAGES += \
     ls_nq_client-v1 \
     libwvdrmengine \
     arm.graphics-V1-ndk_platform \
+    arm.graphics-V5-ndk \
+    arm.mali.platform-V2-ndk \
     libDR \
     libaal_cust_func \
     libaalservice \
     libaiselector \
+    libarm_egl_properties_sysprop \
+    libarm_gralloc_properties_sysprop \
+    libarm_mali_config_sysprops \
     libdpframework \
     libgamehdr \
     libmnl_mtk \
     libmtk_drvb \
+    libmtk_mali_user \
     libneuralnetworks_sl_driver_mtk_prebuilt \
     libneuron_adapter_mgvi \
     libneuron_runtime.5 \
@@ -571,14 +578,20 @@ PRODUCT_PACKAGES += \
     vendor_lib64_hw_vulkan_mali_so \
     vendor_lib64_hw_sensors_mt6895_so \
     vendor_lib64_arm_graphics-V1-ndk_platform_so \
+    vendor_lib64_arm_graphics-V5-ndk_so \
+    vendor_lib64_arm_mali_platform-V2-ndk_so \
     vendor_lib64_libDR_so \
     vendor_lib64_libaal_cust_func_so \
     vendor_lib64_libaalservice_so \
     vendor_lib64_libaiselector_so \
+    vendor_lib64_libarm_egl_properties_sysprop_so \
+    vendor_lib64_libarm_gralloc_properties_sysprop_so \
+    vendor_lib64_libarm_mali_config_sysprops_so \
     vendor_lib64_libdpframework_so \
     vendor_lib64_libgamehdr_so \
     vendor_lib64_libmnl_mtk_so \
     vendor_lib64_libmtk_drvb_so \
+    vendor_lib64_libmtk_mali_user_so \
     vendor_lib64_libneuralnetworks_sl_driver_mtk_prebuilt_so \
     vendor_lib64_libneuron_adapter_mgvi_so \
     vendor_lib64_libneuron_runtime_5_so \
